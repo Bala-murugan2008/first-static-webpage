@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/************************* Navbar **************/
+.navbar{
+    background-color: black;
+    color: orangered;
+}
+
+.nav-ul{
+    list-style: none;
+}
+
+.nav-ul a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 25px;
+    margin-right: 25px;
+    padding: 13px;
+    padding-left: 0px;
+    padding-right: 0px;
+}
+.navdiv ul li{
+    display: inline-block;
+}
+
+.navdiv ul li a{
+    margin: 25px;
+    font-size: 25px;
+
+}
+.navdiv h1:hover{
+    cursor: pointer;
+}
+.navdiv h1{
+    font-family: cursive;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+.nav-ul li a:hover{
+    color: orangered;
+}
+
+/************* Home ***************/
+.home {
+    background-image: url(images/home.png);
+    width: 100%;
+    height: 100vh;
+}
+.home img{
+    height: 300px;
+    width: 300px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.a{
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.b{
+    margin-left:120px;
+    padding-top: 0px;
+}
+.c{
+    margin-left: 80px;
+}
+.home h2{
+    font-family: cursive;
+    font-weight: 5000;
+    font-size: 30px;
+    color: orangered;
+    
+}
+.btn a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 900;
+}
+.btn{
+    background-color: black;
+    margin-left: 100px;
+    margin-top: 10px;
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 0px;
+    padding-bottom: 30px;
+}
+/***************** Menu *************************/
+.menu{
+    background-color: lightgray;
+
+}
+.menu0{
+    background-color: lightgray;
+}
+.h1{
+    font-weight: 900;
+    color: orangered;
+    font-size: 35px;
+    font-family: cursive;
+
+}
+.h3{
+    font-weight: 900;
+    color: orangered;
+    font-size: 25px;
+    font-family: cursive;
+    margin-bottom: 10px;
+}
+.menu{
+    display: flex;
+}
+.menu div:hover{
+    background-color: black;
+    color: orangered;
+}
+.menu1{
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 2px;
+
+}
+.menu2{
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin-right: 5px;
+    padding: 2px;
+}
+.menu3{
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin-right: 5px;
+    padding: 2px;
+}
+.menu4{
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin-right: 5px;
+    padding: 2px;
+}
+
+.biriyani{
+    height: 300px;
+    width: 330px;
+}
+.pizza{
+    height: 300px;
+    width: 330px;
+    
+}
+.burger{
+    height: 300px;
+    width: 330px;
+}
+.fries{
+    height: 300px;
+    width: 282px;  
+}
+/******************* About ******************/
+.about{
+    background-color: lightgray;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+.about0{
+    background-color: lightgray;
+    color: orangered;
+    font-family: cursive;
+    font-size: 20px;
+    margin-top: 5px;
+
+}
+.about img {
+    margin-right: 20px;
+    margin-top: 15px;
+    height: 300px;
+    width: 300px;
+}
+.about p{
+    font-family: cursive;
+    font-size: 20px;
+
+}
+/* ****************Contact us ***************/
+.contact{
+    background-color: gray;
+    color: orangered;
+    font-family: cursive;
+    display: flex;
+}
+.contact0{
+    background-color: gray;
+    color: orangered;
+    font-family: cursive;
+    font-size: 30px;
+    
+}
+.contact1{
+    margin: 40px;
+    margin-top: 20px;
+    margin-left: 100px;
+    padding: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+
+}
+.contact2{
+    margin: 40px;
+    margin-top: 20px;
+    margin-left: 400px;
+    padding: 20px;
+    padding-bottom: 20px;
+}
+.input1{
+    width: 200px;
+    height: 25px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-color: transparent;
+    font-family: cursive;
+}
+.input2{
+    width: 200px;
+    height: 25px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-color: transparent;
+    font-family: cursive;
+}
+.input3{
+    width: 300px;
+    height: 100px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border-color: transparent;
+    font-family: cursive;
+}
+.btn5 a{
+    text-decoration: none;
+    color: white;
+    font-family: cursive;
+}
+.btn5{
+    border-radius: 10px;
+    height: 40px;
+    width: 100px;
+    background-color: black;
+}
+.final{
+    background-color: black;
+    color: white;
+    height: 35px;
+    font-family: cursive;
+    font-size: 15px;
+}
+html{
+    scroll-behavior: smooth;
+} 
